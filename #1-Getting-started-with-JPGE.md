@@ -1,4 +1,3 @@
-# Getting started with JPGE
 In this tutorial you will learn how to create a window and show a 3D cube inside of it.
 
 First of all you need to add the `.jar` file of the engine to your project. It is located at ` /target/JPGE.jar` in the repository.
