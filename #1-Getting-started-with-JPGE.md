@@ -4,7 +4,9 @@ In this tutorial you will learn how to create a window and show a 3D cube inside
 First of all you need to add the `.jar` file of the engine to your project. It is located at ` /target/JPGE.jar` in the repository.
 
  If you are using eclipse:
+
  `right click you project > Properties > Java Build Path > Libraries > Add external jars`
+
 If you want javadoc expand the JPGE.jar that you added just now, left click javadoc location and click edit.
 
 If not just search how add external libraries to your project on the web.
