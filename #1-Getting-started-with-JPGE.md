@@ -7,8 +7,6 @@ First of all you need to add the `.jar` file of the engine to your project. It i
 
  `right click you project > Properties > Java Build Path > Libraries > Add external jars`
 
-If you want javadoc expand the JPGE.jar that you added just now, left click javadoc location and click edit.
-
 If not just search how add external libraries to your project on the web.
 
 Now that you have the `.jar` file in your project we are ready to go.
